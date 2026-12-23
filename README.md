@@ -1,4 +1,4 @@
-# <p align="left">Hi, I'm Zain. I'm a Software Engineer.</p>
+# <p align="left">Hi, I'm Zain.  I'm a Software Engineer.</p>
 
 - Computer Science and Business Administration Double Degree student @ Wilfrid Laurier University
 - Check out my website: [zainbabar.com](https://zainbabar.com)
